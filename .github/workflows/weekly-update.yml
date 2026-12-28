@@ -1,0 +1,45 @@
+name: Weekly Event Auto-Update
+
+on:
+  schedule:
+    # Setiap Jumat pukul 08:00 UTC = 15:00 WIB
+    - cron: '0 8 * * 5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-events:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync feeds, archive expired events, and regenerate ICS/RSS
+        run: node scripts/sync-events.mjs --fetch --touch --actor="github-actions"
+
+      - name: Validate schema & run unit tests
+        run: |
+          node scripts/sync-events.mjs --validate
+          node --test test/*.test.mjs
+
+      - name: Commit & push updated event data
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            TODAY=$(TZ=Asia/Jakarta date '+%Y-%m-%d')
+            git add data/
+            git commit -m "chore(data): auto-update weekly events (${TODAY})"
+            git push origin main
+          else
+            echo "Tidak ada perubahan pada folder data/."
+          fi

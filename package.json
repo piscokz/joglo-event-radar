@@ -1,0 +1,16 @@
+{
+  "name": "joglo-event-radar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Radar event AI, teknologi, dan anime di Jogja, Solo, dan sekitarnya — diperbarui otomatis setiap minggu di GitHub Pages",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "sync": "node scripts/sync-events.mjs --fetch --touch",
+    "build-feeds": "node scripts/sync-events.mjs --touch",
+    "validate": "node scripts/sync-events.mjs --validate",
+    "test": "node --test test/*.test.mjs"
+  }
+}

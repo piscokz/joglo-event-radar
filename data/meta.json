@@ -1,0 +1,71 @@
+{
+  "siteName": "JOGLO RADAR",
+  "siteUrl": "https://piscokz.github.io/joglo-event-radar/",
+  "schedule": "Setiap Jumat 16:00 WIB",
+  "lastCheckedAt": "2026-12-28T17:12:00+07:00",
+  "lastContentUpdateAt": "2026-12-28T17:12:00+07:00",
+  "todayWib": "2026-12-28",
+  "counts": {
+    "total": 20,
+    "upcoming": 12,
+    "tba": 2,
+    "past": 6,
+    "aiUpcoming": 7,
+    "techUpcoming": 4,
+    "animeUpcoming": 1
+  },
+  "sources": [
+    {
+      "name": "RuangCosplay",
+      "url": "https://ruangcosplay.com/event",
+      "type": "otomatis + kurasi"
+    },
+    {
+      "name": "GDG Jogjakarta & Kampus",
+      "url": "https://gdg.community.dev/gdg-jogjakarta/",
+      "type": "otomatis + kurasi"
+    },
+    {
+      "name": "Inixindo Jogja",
+      "url": "https://inixindojogja.co.id/news/",
+      "type": "otomatis + kurasi"
+    },
+    {
+      "name": "Seminar UDB Surakarta",
+      "url": "https://seminar.udb.ac.id/",
+      "type": "otomatis + kurasi"
+    },
+    {
+      "name": "ISRITI UTDI",
+      "url": "https://isriti.utdi.ac.id/",
+      "type": "kurasi mingguan"
+    },
+    {
+      "name": "PAPTEKINDO UNS",
+      "url": "https://paptekindo.co/international-conference",
+      "type": "kurasi mingguan"
+    },
+    {
+      "name": "Comic Paradise (Comipara)",
+      "url": "https://www.comipara.com/",
+      "type": "kurasi mingguan"
+    },
+    {
+      "name": "AniEvo Yogyakarta",
+      "url": "https://anievo.id/events/cities/yogyakarta",
+      "type": "kurasi mingguan"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-28",
+      "timestamp": "2026-12-28T17:12:00+07:00",
+      "actor": "initial-seed",
+      "added": 0,
+      "updated": 0,
+      "archived": 0,
+      "sourcesChecked": 4,
+      "note": "Pengecekan rutin selesai — tidak ada perubahan jadwal."
+    }
+  ]
+}

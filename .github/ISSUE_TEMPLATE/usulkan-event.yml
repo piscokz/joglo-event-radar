@@ -1,0 +1,70 @@
+name: Usulkan Event Baru
+description: Kirim usulan event AI, teknologi, atau anime/cosplay di Yogyakarta, Solo, dan sekitarnya.
+title: "[Event] "
+labels: ["event-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Terima kasih telah membantu memperbarui **JOGLO RADAR**! Isi detail event di bawah dengan tautan sumber resmi (bukan rumor/poster tanpa sumber) agar dapat diverifikasi pada pembaruan mingguan berikutnya.
+  - type: input
+    id: title
+    attributes:
+      label: Nama Acara
+      placeholder: Contoh: GDG Jogjakarta Build with AI 2027
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Kategori
+      options:
+        - AI & Riset
+        - Teknologi & Dev
+        - Anime & Jejepangan
+    validations:
+      required: true
+  - type: dropdown
+    id: region
+    attributes:
+      label: Area Lokasi
+      options:
+        - Yogyakarta (Kota)
+        - Solo / Surakarta
+        - Sekitarnya (Sleman, Bantul, Kulon Progo, Gunungkidul, Sukoharjo, Karanganyar, Klaten, Boyolali, Sragen, Wonogiri, Magelang)
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Tanggal Acara
+      description: Format YYYY-MM-DD (atau rentang YYYY-MM-DD s.d. YYYY-MM-DD, atau tulis TBA).
+      placeholder: 2027-02-14
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: Venue / Lokasi & Waktu
+      placeholder: Contoh: Auditorium UNS, Surakarta (09:00 - 15:00 WIB)
+    validations:
+      required: true
+  - type: input
+    id: organizer
+    attributes:
+      label: Penyelenggara & Biaya
+      placeholder: Contoh: GDG Solo — Gratis
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Tautan Resmi / Pendaftaran
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Ringkasan Singkat (opsional)
+      placeholder: Topik utama, pembicara, atau aktivitas unggulan acara.

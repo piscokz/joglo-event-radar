@@ -1,0 +1,129 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JOGLO RADAR//Event AI Teknologi Anime Jogja-Solo//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JOGLO RADAR — Event AI, Teknologi & Anime
+X-WR-TIMEZONE:Asia/Jakarta
+X-WR-CALDESC:Jadwal event AI, teknologi, dan anime di Yogyakarta, Solo, dan sekitarnya.
+BEGIN:VEVENT
+UID:iceair-2026-yogyakarta@joglo-event-radar.github.io
+DTSTAMP:20261228T101256Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261230
+SUMMARY:International Conference on Electronics\, Artificial Intelligence & Robotics (ICEAIR 2026)
+LOCATION:Yogyakarta (detail venue di situs resmi penyelenggara) — Yogyakarta\, D.I. Yogyakarta
+DESCRIPTION:Konferensi internasional yang mempertemukan peneliti dan praktisi elektronika\, kecerdasan buatan (AI)\, serta robotika di Yogyakarta.\nKategori: AI · Konferensi\nWaktu: TBA\nBiaya: Berbayar (lihat situs resmi)\nSumber: https://www.allconferencealert.com/yogyakarta/artificial-intelligence
+URL:https://www.allconferencealert.com/yogyakarta/artificial-intelligence
+END:VEVENT
+BEGIN:VEVENT
+UID:iccidmsc-2027-yogyakarta@joglo-event-radar.github.io
+DTSTAMP:20261228T101256Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270103
+SUMMARY:International Conference on Contemporary Issues in Data Mining for Smart Cities (ICCIDMSC 2027)
+LOCATION:Yogyakarta (detail venue di situs resmi penyelenggara) — Yogyakarta\, D.I. Yogyakarta
+DESCRIPTION:Forum akademik internasional mengenai data mining\, analitik data skala besar\, dan penerapan kecerdasan buatan untuk ekosistem kota pintar.\nKategori: AI · Konferensi\nWaktu: TBA\nBiaya: Berbayar (lihat situs resmi)\nSumber: https://www.allconferencealert.com/yogyakarta/artificial-intelligence
+URL:https://www.allconferencealert.com/yogyakarta/artificial-intelligence
+END:VEVENT
+BEGIN:VEVENT
+UID:ic-garuda-2027-udb-solo@joglo-event-radar.github.io
+DTSTAMP:20261228T101256Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:IC-GARUDA 2027: International Conference on Global Advancement through Resilience\, Innovation\, and Sustainable Development
+LOCATION:Online via Zoom (Host: Pascasarjana UDB Surakarta) — Surakarta (Solo)\, Jawa Tengah
+DESCRIPTION:Konferensi internasional lintas disiplin yang dihost dari Solo. Keynote utama membahas AI-Driven Cybersecurity untuk ekosistem digital yang tangguh serta inovasi teknologi berkelanjutan.\nKategori: AI · Konferensi\nWaktu: 08:00 WIB - selesai\nBiaya: Berbayar / Registrasi\nSumber: https://icgaruda.udb.ac.id/
+URL:https://icgaruda.udb.ac.id/
+END:VEVENT
+BEGIN:VEVENT
+UID:hubisintek-2027-udb-solo@joglo-event-radar.github.io
+DTSTAMP:20261228T101256Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Seminar Nasional & Call For Papers HUBISINTEK 2027
+LOCATION:Online via Zoom (Host: UDB Surakarta) — Surakarta (Solo)\, Jawa Tengah
+DESCRIPTION:Seminar nasional bertema 'Menuju Gagasan yang Berdampak: Inovasi untuk Masa Depan Berkelanjutan' yang mencakup bidang sains\, teknologi\, bisnis\, dan hukum. Termasuk e-sertifikat dan e-prosiding pemakalah.\nKategori: TECH · Seminar\nWaktu: 08:00 WIB - selesai\nBiaya: Berbayar / E-Sertifikat\nSumber: https://seminar.udb.ac.id/
+URL:https://seminar.udb.ac.id/
+END:VEVENT
+BEGIN:VEVENT
+UID:inixindo-ai-data-analytics-2027@joglo-event-radar.github.io
+DTSTAMP:20261228T101256Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:AI-Powered Data Analytics Expert Track — Inixindo Jogja
+LOCATION:Inixindo Jogja\, Jl. Kenari No. 69\, Yogyakarta — Kota Yogyakarta\, D.I. Yogyakarta
+DESCRIPTION:Program intensif dua hari yang membahas alur kerja analitik data modern berbasis kecerdasan buatan untuk praktisi data\, analis bisnis\, dan tim TI.\nKategori: AI · Workshop\nWaktu: 09:00 - 16:00 WIB\nBiaya: Presale Rp 740.000 (Normal Rp 1.450.000)\nSumber: https://inixindojogja.co.id/news/
+URL:https://inixindojogja.co.id/news/
+END:VEVENT
+BEGIN:VEVENT
+UID:isriti-2027-utdi-sleman@joglo-event-radar.github.io
+DTSTAMP:20261228T101256Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:2027 9th International Seminar on Research of Information Technology and Intelligent Systems (ISRITI 2027)
+LOCATION:Sahid Raya Hotel & Convention Yogyakarta\, Jl. Babarsari No. 2\, Depok\, Sleman — Sleman\, D.I. Yogyakarta
+DESCRIPTION:Konferensi IEEE (Record #74533) bertema 'Agentic Intelligence: Shaping the Future of Computing\, Information Systems\, and Digital Innovation'. Mencakup AI\, computer vision\, robotika\, keamanan jaringan\, dan komputasi awan.\nKategori: AI · Konferensi\nWaktu: 08:00 - 17:00 WIB\nBiaya: Mulai Rp 750.000 (Non-Presenter)\nSumber: https://isriti.utdi.ac.id/
+URL:https://isriti.utdi.ac.id/#pricing
+END:VEVENT
+BEGIN:VEVENT
+UID:icascids-2027-yogyakarta@joglo-event-radar.github.io
+DTSTAMP:20261228T101256Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:International Conference on AI Security in Critical Infrastructure and Defense Systems (ICASCIDS 2027)
+LOCATION:Yogyakarta (detail venue di situs resmi penyelenggara) — Yogyakarta\, D.I. Yogyakarta
+DESCRIPTION:Diskusi riset dan konferensi khusus keamanan sistem AI pada infrastruktur kritis serta pertahanan siber. Pengumpulan makalah dibuka hingga 19 Januari 2027.\nKategori: AI · Konferensi\nWaktu: TBA\nBiaya: Berbayar (CFP s.d. 19 Jan 2027)\nSumber: https://www.allconferencealert.com/yogyakarta/artificial-intelligence
+URL:https://www.allconferencealert.com/yogyakarta/artificial-intelligence
+END:VEVENT
+BEGIN:VEVENT
+UID:ate-2027-yogyakarta@joglo-event-radar.github.io
+DTSTAMP:20261228T101256Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270316
+SUMMARY:AI Technology Exposition (ATE 2027)
+LOCATION:Yogyakarta (detail venue di situs resmi penyelenggara) — Yogyakarta\, D.I. Yogyakarta
+DESCRIPTION:Eksposisi dua hari yang menampilkan perkembangan aplikasi teknologi kecerdasan buatan\, rekayasa sistem\, dan solusi industri terbaru. Tenggat pengumpulan makalah 10 Februari 2027.\nKategori: TECH · Expo\nWaktu: TBA\nBiaya: Berbayar (CFP s.d. 10 Feb 2027)\nSumber: https://www.allconferencealert.com/yogyakarta/artificial-intelligence
+URL:https://www.allconferencealert.com/yogyakarta/artificial-intelligence
+END:VEVENT
+BEGIN:VEVENT
+UID:comipara-8-2027-bantul@joglo-event-radar.github.io
+DTSTAMP:20261228T101256Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:Comipara 8 — Comic Paradise 8 ("Connect your passion!")
+LOCATION:Jogja Expo Center (JEC) Grand Bima Hall\, Banguntapan\, Bantul — Bantul\, D.I. Yogyakarta
+DESCRIPTION:Edisi ke-8 festival komik\, artist alley\, doujin\, dan cosplay terbesar di Yogyakarta. Menghadirkan creator market\, Guild Comipara\, talkshow kreator\, serta parade kostum.\nKategori: ANIME · Festival\nWaktu: TBA\nBiaya: Tiket Reguler · Pendaftaran Creator Dibuka\nSumber: https://ruangcosplay.com/event/comipara-8
+URL:https://www.comipara.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:gcaieet-2027-yogyakarta@joglo-event-radar.github.io
+DTSTAMP:20261228T101256Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270501
+SUMMARY:Global Conference on Artificial Intelligence and Emerging Engineering Technologies (GCAIEET 2027)
+LOCATION:Yogyakarta (detail venue di situs resmi penyelenggara) — Yogyakarta\, D.I. Yogyakarta
+DESCRIPTION:Pertemuan internasional dua hari mengenai terobosan machine learning dan AI pada rekayasa struktur\, lingkungan\, serta desain produk. Tenggat abstrak 28 Maret 2027.\nKategori: AI · Konferensi\nWaktu: TBA\nBiaya: Berbayar (Abstrak s.d. 28 Mar 2027)\nSumber: https://www.freeconferencealerts.com/conference/yanjiuconference-gcaieet-2027-3200901
+URL:https://www.freeconferencealerts.com/conference/yanjiuconference-gcaieet-2027-3200901
+END:VEVENT
+BEGIN:VEVENT
+UID:icdmims-2027-yogyakarta@joglo-event-radar.github.io
+DTSTAMP:20261228T101256Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:International Conference on Digital Manufacturing and Intelligent Maintenance Systems (ICDMIMS 2027)
+LOCATION:Yogyakarta (detail venue di situs resmi penyelenggara) — Yogyakarta\, D.I. Yogyakarta
+DESCRIPTION:Konferensi yang menyoroti manufaktur digital\, otomasi industri\, predictive maintenance\, dan sistem pemeliharaan cerdas berbasis AI. Pengumpulan makalah hingga 29 April 2027.\nKategori: TECH · Konferensi\nWaktu: TBA\nBiaya: Berbayar (CFP s.d. 29 Apr 2027)\nSumber: https://www.allconferencealert.com/yogyakarta/artificial-intelligence
+URL:https://www.allconferencealert.com/yogyakarta/artificial-intelligence
+END:VEVENT
+BEGIN:VEVENT
+UID:paptekindo-2027-uns-solo@joglo-event-radar.github.io
+DTSTAMP:20261228T101256Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271026
+SUMMARY:International Conference & Convention PAPTEKINDO 2027
+LOCATION:Auditorium UNS / UNS Tower Surakarta & Kampus V UNS Pabelan\, Kartasura — Surakarta (Solo) & Sukoharjo
+DESCRIPTION:Konferensi internasional bertema transformasi pendidikan teknik dan vokasi di era AI serta ekonomi digital\, berlokasi di UNS Surakarta dan Kampus V Pabelan.\nKategori: TECH · Konferensi\nWaktu: Sesuai jadwal delegasi (Presentasi Daring 5–8 Okt 2027)\nBiaya: Registrasi Delegasi / Pemakalah\nSumber: https://paptekindo.co/international-conference
+URL:https://paptekindo.co/international-conference
+END:VEVENT
+END:VCALENDAR
