@@ -7,18 +7,8 @@ X-WR-CALNAME:JOGLO RADAR — Event AI, Teknologi & Anime
 X-WR-TIMEZONE:Asia/Jakarta
 X-WR-CALDESC:Jadwal event AI, teknologi, dan anime di Yogyakarta, Solo, dan sekitarnya.
 BEGIN:VEVENT
-UID:iceair-2026-yogyakarta@joglo-event-radar.github.io
-DTSTAMP:20261228T101256Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261230
-SUMMARY:International Conference on Electronics\, Artificial Intelligence & Robotics (ICEAIR 2026)
-LOCATION:Yogyakarta (detail venue di situs resmi penyelenggara) — Yogyakarta\, D.I. Yogyakarta
-DESCRIPTION:Konferensi internasional yang mempertemukan peneliti dan praktisi elektronika\, kecerdasan buatan (AI)\, serta robotika di Yogyakarta.\nKategori: AI · Konferensi\nWaktu: TBA\nBiaya: Berbayar (lihat situs resmi)\nSumber: https://www.allconferencealert.com/yogyakarta/artificial-intelligence
-URL:https://www.allconferencealert.com/yogyakarta/artificial-intelligence
-END:VEVENT
-BEGIN:VEVENT
 UID:iccidmsc-2027-yogyakarta@joglo-event-radar.github.io
-DTSTAMP:20261228T101256Z
+DTSTAMP:20270101T090436Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270103
 SUMMARY:International Conference on Contemporary Issues in Data Mining for Smart Cities (ICCIDMSC 2027)
@@ -27,8 +17,18 @@ DESCRIPTION:Forum akademik internasional mengenai data mining\, analitik data sk
 URL:https://www.allconferencealert.com/yogyakarta/artificial-intelligence
 END:VEVENT
 BEGIN:VEVENT
+UID:marketplace-19-wibu-session-2027-01-10@joglo-event-radar.github.io
+DTSTAMP:20270101T090436Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Market Place 19 - Wibu Session
+LOCATION:Convention Hall Tirtonadi Solo — Surakarta (Solo)\, Jawa Tengah
+DESCRIPTION:Event budaya pop Jepang dan wibu session awal tahun oleh Japanetz di Convention Hall Tirtonadi Solo dengan coswalk parade\, cosplay showcase\, dan community gathering.\nKategori: ANIME · Festival\nWaktu: 15.00 - 22.00 WIB\nBiaya: Gratis (Free HTM)\nSumber: https://ruangcosplay.com/event/market-place-19-wibu-session
+URL:https://ruangcosplay.com/event/market-place-19-wibu-session
+END:VEVENT
+BEGIN:VEVENT
 UID:ic-garuda-2027-udb-solo@joglo-event-radar.github.io
-DTSTAMP:20261228T101256Z
+DTSTAMP:20270101T090436Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:IC-GARUDA 2027: International Conference on Global Advancement through Resilience\, Innovation\, and Sustainable Development
@@ -38,7 +38,7 @@ URL:https://icgaruda.udb.ac.id/
 END:VEVENT
 BEGIN:VEVENT
 UID:hubisintek-2027-udb-solo@joglo-event-radar.github.io
-DTSTAMP:20261228T101256Z
+DTSTAMP:20270101T090436Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Seminar Nasional & Call For Papers HUBISINTEK 2027
@@ -48,7 +48,7 @@ URL:https://seminar.udb.ac.id/
 END:VEVENT
 BEGIN:VEVENT
 UID:inixindo-ai-data-analytics-2027@joglo-event-radar.github.io
-DTSTAMP:20261228T101256Z
+DTSTAMP:20270101T090436Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270129
 SUMMARY:AI-Powered Data Analytics Expert Track — Inixindo Jogja
@@ -58,7 +58,7 @@ URL:https://inixindojogja.co.id/news/
 END:VEVENT
 BEGIN:VEVENT
 UID:isriti-2027-utdi-sleman@joglo-event-radar.github.io
-DTSTAMP:20261228T101256Z
+DTSTAMP:20270101T090436Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:2027 9th International Seminar on Research of Information Technology and Intelligent Systems (ISRITI 2027)
@@ -67,8 +67,18 @@ DESCRIPTION:Konferensi IEEE (Record #74533) bertema 'Agentic Intelligence: Shapi
 URL:https://isriti.utdi.ac.id/#pricing
 END:VEVENT
 BEGIN:VEVENT
+UID:iccnit-2027-yogyakarta@joglo-event-radar.github.io
+DTSTAMP:20270101T090436Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270207
+SUMMARY:International Conference on Computer Networks and Internet Technologies (ICCNIT 2027)
+LOCATION:Yogyakarta (detail venue di situs resmi penyelenggara) — Yogyakarta\, D.I. Yogyakarta
+DESCRIPTION:Konferensi internasional mengenai arsitektur jaringan komputer\, protokol jaringan nirkabel\, sistem terdistribusi\, dan teknologi internet di Yogyakarta.\nKategori: TECH · Konferensi\nWaktu: TBA\nBiaya: Berbayar (lihat situs resmi)\nSumber: https://www.allconferencealert.com/yogyakarta/computer-networks
+URL:https://www.allconferencealert.com/yogyakarta/computer-networks
+END:VEVENT
+BEGIN:VEVENT
 UID:icascids-2027-yogyakarta@joglo-event-radar.github.io
-DTSTAMP:20261228T101256Z
+DTSTAMP:20270101T090436Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:International Conference on AI Security in Critical Infrastructure and Defense Systems (ICASCIDS 2027)
@@ -78,7 +88,7 @@ URL:https://www.allconferencealert.com/yogyakarta/artificial-intelligence
 END:VEVENT
 BEGIN:VEVENT
 UID:ate-2027-yogyakarta@joglo-event-radar.github.io
-DTSTAMP:20261228T101256Z
+DTSTAMP:20270101T090436Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270316
 SUMMARY:AI Technology Exposition (ATE 2027)
@@ -87,8 +97,18 @@ DESCRIPTION:Eksposisi dua hari yang menampilkan perkembangan aplikasi teknologi 
 URL:https://www.allconferencealert.com/yogyakarta/artificial-intelligence
 END:VEVENT
 BEGIN:VEVENT
+UID:ci2a-2027-ukdw-yogyakarta@joglo-event-radar.github.io
+DTSTAMP:20270101T090436Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:2nd International Conference on Connected Intelligence for Industrial Applications (CI2A 2027)
+LOCATION:Universitas Kristen Duta Wacana (UKDW)\, Kota Yogyakarta — Kota Yogyakarta\, D.I. Yogyakarta
+DESCRIPTION:Konferensi internasional ke-2 mengenai konvergensi Artificial Intelligence (AI)\, Industrial IoT\, Edge Computing\, dan Smart Automation di kampus UKDW Yogyakarta.\nKategori: AI · Konferensi\nWaktu: 08:30 WIB - selesai\nBiaya: Berbayar (lihat situs resmi)\nSumber: https://ci2a.info/
+URL:https://ci2a.info/
+END:VEVENT
+BEGIN:VEVENT
 UID:comipara-8-2027-bantul@joglo-event-radar.github.io
-DTSTAMP:20261228T101256Z
+DTSTAMP:20270101T090436Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270405
 SUMMARY:Comipara 8 — Comic Paradise 8 ("Connect your passion!")
@@ -98,7 +118,7 @@ URL:https://www.comipara.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:gcaieet-2027-yogyakarta@joglo-event-radar.github.io
-DTSTAMP:20261228T101256Z
+DTSTAMP:20270101T090436Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270501
 SUMMARY:Global Conference on Artificial Intelligence and Emerging Engineering Technologies (GCAIEET 2027)
@@ -108,7 +128,7 @@ URL:https://www.freeconferencealerts.com/conference/yanjiuconference-gcaieet-202
 END:VEVENT
 BEGIN:VEVENT
 UID:icdmims-2027-yogyakarta@joglo-event-radar.github.io
-DTSTAMP:20261228T101256Z
+DTSTAMP:20270101T090436Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:International Conference on Digital Manufacturing and Intelligent Maintenance Systems (ICDMIMS 2027)
@@ -118,7 +138,7 @@ URL:https://www.allconferencealert.com/yogyakarta/artificial-intelligence
 END:VEVENT
 BEGIN:VEVENT
 UID:paptekindo-2027-uns-solo@joglo-event-radar.github.io
-DTSTAMP:20261228T101256Z
+DTSTAMP:20270101T090436Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271026
 SUMMARY:International Conference & Convention PAPTEKINDO 2027

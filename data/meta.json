@@ -2,17 +2,17 @@
   "siteName": "JOGLO RADAR",
   "siteUrl": "https://piscokz.github.io/joglo-event-radar/",
   "schedule": "Setiap Jumat 16:00 WIB",
-  "lastCheckedAt": "2026-12-28T17:12:00+07:00",
-  "lastContentUpdateAt": "2026-12-28T17:12:00+07:00",
-  "todayWib": "2026-12-28",
+  "lastCheckedAt": "2027-01-01T16:04:00+07:00",
+  "lastContentUpdateAt": "2027-01-01T16:04:00+07:00",
+  "todayWib": "2027-01-01",
   "counts": {
-    "total": 20,
-    "upcoming": 12,
+    "total": 23,
+    "upcoming": 14,
     "tba": 2,
-    "past": 6,
+    "past": 7,
     "aiUpcoming": 7,
-    "techUpcoming": 4,
-    "animeUpcoming": 1
+    "techUpcoming": 5,
+    "animeUpcoming": 2
   },
   "sources": [
     {
@@ -57,6 +57,16 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T16:04:00+07:00",
+      "actor": "antigravity-weekly",
+      "added": 3,
+      "updated": 0,
+      "archived": 1,
+      "sourcesChecked": 4,
+      "note": "+3 event baru, 1 diarsipkan"
+    },
     {
       "date": "2026-12-28",
       "timestamp": "2026-12-28T17:12:00+07:00",
