@@ -2,7 +2,7 @@
   "siteName": "JOGLO RADAR",
   "siteUrl": "https://piscokz.github.io/joglo-event-radar/",
   "schedule": "Setiap Jumat 16:00 WIB",
-  "lastCheckedAt": "2027-01-01T16:04:00+07:00",
+  "lastCheckedAt": "2027-01-01T23:15:00+07:00",
   "lastContentUpdateAt": "2027-01-01T16:04:00+07:00",
   "todayWib": "2027-01-01",
   "counts": {
@@ -57,6 +57,16 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T23:15:00+07:00",
+      "actor": "github-actions",
+      "added": 0,
+      "updated": 0,
+      "archived": 0,
+      "sourcesChecked": 4,
+      "note": "Pengecekan rutin selesai — tidak ada perubahan jadwal."
+    },
     {
       "date": "2027-01-01",
       "timestamp": "2027-01-01T16:04:00+07:00",
