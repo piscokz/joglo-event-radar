@@ -6,15 +6,7 @@
     <atom:link href="https://piscokz.github.io/joglo-event-radar/data/feed.xml" rel="self" type="application/rss+xml" />
     <description>Direktori kurasi event AI, teknologi, dan budaya pop Jepang di Yogyakarta, Surakarta (Solo), dan sekitarnya. Diperbarui setiap minggu.</description>
     <language>id</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:12:56 GMT</lastBuildDate>
-    <item>
-      <title>International Conference on Electronics, Artificial Intelligence &amp; Robotics (ICEAIR 2026)</title>
-      <link>https://piscokz.github.io/joglo-event-radar/?event=iceair-2026-yogyakarta</link>
-      <guid isPermaLink="false">iceair-2026-yogyakarta</guid>
-      <category>ai</category>
-      <pubDate>Mon, 28 Dec 2026 02:00:00 GMT</pubDate>
-      <description>2026-12-28 s.d. 2026-12-29 · Yogyakarta, D.I. Yogyakarta · Yogyakarta (detail venue di situs resmi penyelenggara) — Konferensi internasional yang mempertemukan peneliti dan praktisi elektronika, kecerdasan buatan (AI), serta robotika di Yogyakarta. (Biaya: Berbayar (lihat situs resmi))</description>
-    </item>
+    <lastBuildDate>Fri, 01 Jan 2027 09:04:36 GMT</lastBuildDate>
     <item>
       <title>International Conference on Contemporary Issues in Data Mining for Smart Cities (ICCIDMSC 2027)</title>
       <link>https://piscokz.github.io/joglo-event-radar/?event=iccidmsc-2027-yogyakarta</link>
@@ -22,6 +14,14 @@
       <category>ai</category>
       <pubDate>Mon, 28 Dec 2026 02:00:00 GMT</pubDate>
       <description>2027-01-01 s.d. 2027-01-02 · Yogyakarta, D.I. Yogyakarta · Yogyakarta (detail venue di situs resmi penyelenggara) — Forum akademik internasional mengenai data mining, analitik data skala besar, dan penerapan kecerdasan buatan untuk ekosistem kota pintar. (Biaya: Berbayar (lihat situs resmi))</description>
+    </item>
+    <item>
+      <title>Market Place 19 - Wibu Session</title>
+      <link>https://piscokz.github.io/joglo-event-radar/?event=marketplace-19-wibu-session-2027-01-10</link>
+      <guid isPermaLink="false">marketplace-19-wibu-session-2027-01-10</guid>
+      <category>anime</category>
+      <pubDate>Fri, 01 Jan 2027 02:00:00 GMT</pubDate>
+      <description>2027-01-10 · Surakarta (Solo), Jawa Tengah · Convention Hall Tirtonadi Solo — Event budaya pop Jepang dan wibu session awal tahun oleh Japanetz di Convention Hall Tirtonadi Solo dengan coswalk parade, cosplay showcase, dan community gathering. (Biaya: Gratis (Free HTM))</description>
     </item>
     <item>
       <title>IC-GARUDA 2027: International Conference on Global Advancement through Resilience, Innovation, and Sustainable Development</title>
@@ -56,6 +56,14 @@
       <description>2027-01-30 · Sleman, D.I. Yogyakarta · Sahid Raya Hotel &amp; Convention Yogyakarta, Jl. Babarsari No. 2, Depok, Sleman — Konferensi IEEE (Record #74533) bertema &apos;Agentic Intelligence: Shaping the Future of Computing, Information Systems, and Digital Innovation&apos;. Mencakup AI, computer vision, robotika, keamanan jaringan, dan komputasi awan. (Biaya: Mulai Rp 750.000 (Non-Presenter))</description>
     </item>
     <item>
+      <title>International Conference on Computer Networks and Internet Technologies (ICCNIT 2027)</title>
+      <link>https://piscokz.github.io/joglo-event-radar/?event=iccnit-2027-yogyakarta</link>
+      <guid isPermaLink="false">iccnit-2027-yogyakarta</guid>
+      <category>tech</category>
+      <pubDate>Fri, 01 Jan 2027 02:00:00 GMT</pubDate>
+      <description>2027-02-05 s.d. 2027-02-06 · Yogyakarta, D.I. Yogyakarta · Yogyakarta (detail venue di situs resmi penyelenggara) — Konferensi internasional mengenai arsitektur jaringan komputer, protokol jaringan nirkabel, sistem terdistribusi, dan teknologi internet di Yogyakarta. (Biaya: Berbayar (lihat situs resmi))</description>
+    </item>
+    <item>
       <title>International Conference on AI Security in Critical Infrastructure and Defense Systems (ICASCIDS 2027)</title>
       <link>https://piscokz.github.io/joglo-event-radar/?event=icascids-2027-yogyakarta</link>
       <guid isPermaLink="false">icascids-2027-yogyakarta</guid>
@@ -70,6 +78,14 @@
       <category>tech</category>
       <pubDate>Mon, 28 Dec 2026 02:00:00 GMT</pubDate>
       <description>2027-03-14 s.d. 2027-03-15 · Yogyakarta, D.I. Yogyakarta · Yogyakarta (detail venue di situs resmi penyelenggara) — Eksposisi dua hari yang menampilkan perkembangan aplikasi teknologi kecerdasan buatan, rekayasa sistem, dan solusi industri terbaru. Tenggat pengumpulan makalah 10 Februari 2027. (Biaya: Berbayar (CFP s.d. 10 Feb 2027))</description>
+    </item>
+    <item>
+      <title>2nd International Conference on Connected Intelligence for Industrial Applications (CI2A 2027)</title>
+      <link>https://piscokz.github.io/joglo-event-radar/?event=ci2a-2027-ukdw-yogyakarta</link>
+      <guid isPermaLink="false">ci2a-2027-ukdw-yogyakarta</guid>
+      <category>ai</category>
+      <pubDate>Fri, 01 Jan 2027 02:00:00 GMT</pubDate>
+      <description>2027-03-19 s.d. 2027-03-21 · Kota Yogyakarta, D.I. Yogyakarta · Universitas Kristen Duta Wacana (UKDW), Kota Yogyakarta — Konferensi internasional ke-2 mengenai konvergensi Artificial Intelligence (AI), Industrial IoT, Edge Computing, dan Smart Automation di kampus UKDW Yogyakarta. (Biaya: Berbayar (lihat situs resmi))</description>
     </item>
     <item>
       <title>Comipara 8 — Comic Paradise 8 (&quot;Connect your passion!&quot;)</title>
